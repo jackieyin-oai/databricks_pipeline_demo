@@ -1,0 +1,31 @@
+[project]
+name = "finance-forecast-pipeline"
+version = "0.0.4"
+description = ""
+requires-python = ">=3.10"
+dependencies = [
+  "joblib",
+  "matplotlib",
+  "mlflow",
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "xgboost",
+  "pytest",
+  "ipykernel>=7.1.0",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src", "src.*"]
+
+[tool.uv.workspace]
+# Add local packages under ./packages later (e.g. packages/my_pkg)
+members = ["packages/*"]
