@@ -5,7 +5,7 @@ targets:
       host: https://dbc-f95a7ad1-8e92.cloud.databricks.com
     variables:
       demo_base_path: "/Volumes/finance/sandbox/demo"
-      demo_cluster_id: "0127-002406-92ilioeo"
+      demo_cluster_id: "0122-155625-201s191s"
     resources:
       jobs:
         demo_dag_job:
