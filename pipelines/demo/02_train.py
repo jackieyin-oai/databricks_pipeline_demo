@@ -22,7 +22,7 @@ def _set_task_value(key: str, value: str) -> None:
 
 def _parse_args() -> tuple[str, str]:
     parser = argparse.ArgumentParser(description="Train demo summary stats.")
-    parser.add_argument("--base-path", dest="base_path", default="/Volumes/finance/sandbox/forecast/demo")
+    parser.add_argument("--base-path", dest="base_path", default="/Volumes/finance/sandbox/demo")
     parser.add_argument("--run-id", dest="run_id", default="")
     args, _ = parser.parse_known_args()
     run_id = args.run_id or f"local-{uuid.uuid4().hex[:8]}"
