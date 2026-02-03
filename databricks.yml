@@ -24,7 +24,7 @@ variables:
 
 targets:
   dev:
-    mode: production
+    mode: development
     default: true
     workspace:
       host: https://dbc-f95a7ad1-8e92.cloud.databricks.com
